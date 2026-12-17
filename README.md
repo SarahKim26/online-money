@@ -10,6 +10,15 @@
 ## 청소도구 제휴영상
 - `청소도구-제휴영상/`: 청소도구 제휴영상 제작 자료(이관 대기).
 
+## 구글드라이브 (결과물 저장 위치)
+
+영상·이미지·MP3 등 결과물은 PC가 아니라 구글드라이브에 정리한다(2026-12-17 지시).
+
+- `0.인생이여행`: https://drive.google.com/drive/folders/1OhhPq9-4yj_0tr0Hc1eY9wiNHz20V0tN
+  - 여행 릴스: `<월>/<일>/` (예: 12/17)
+  - 청소도구 제휴영상: `청소도구 제휴영상/<월>/<일>/`
+- 저장 규칙 문서: https://docs.google.com/document/d/1uyo1VW9dOGvcjzwvJY-p5wsPMY3TXnAtaZZpEtPZX5A
+
 ## 노션
 - 인생이여행 작업 허브: https://app.notion.com/p/410ef5a2d911815486bff3828ff3aeb4
   - 여행 릴스 제작: https://app.notion.com/p/410ef5a2d91181d98d53ec11570ed46d
