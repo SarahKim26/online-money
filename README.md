@@ -12,7 +12,10 @@
 
 ## 구글드라이브 (결과물 저장 위치)
 
-영상·이미지·MP3 등 결과물은 PC가 아니라 구글드라이브에 정리한다(2026-12-17 지시).
+클로드에서 하는 **모든 작업**의 결과물은 PC가 아니라 구글드라이브에 정리한다(2026-12-17 지시). 규칙: `저장위치-규칙.md`
+
+- 일반 작업 `0.클로드 작업`: https://drive.google.com/drive/folders/1KR-zYcbZElqvXP0u3VfvdWpvyaHg1_bz
+  - `<년-월>/<월-일>/` (예: 2026-12/12-17)
 
 - `0.인생이여행`: https://drive.google.com/drive/folders/1OhhPq9-4yj_0tr0Hc1eY9wiNHz20V0tN
   - 여행 릴스: `<월>/<일>/` (예: 12/17)
