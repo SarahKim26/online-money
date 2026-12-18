@@ -22,3 +22,6 @@ git clone https://github.com/SarahKim26/online-money.git
 ```
 
 작업 후에는 `git pull` → 수정 → `git commit` → `git push` 순서로 올린다.
+
+## 퍼스널 브랜딩 (라이크미 채널)
+- `브랜딩-기획/`: AI 브랜드 채널 포지셔닝·콘텐츠 기획안.
